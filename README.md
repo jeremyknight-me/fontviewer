@@ -9,7 +9,7 @@ Font Viewer is a small Windows WPF application (C#) created as a learning projec
 - Windows 10/11 (desktop environment)
 - .NET 11 SDK (`net11.0-windows`)
 - Microsoft Edge WebView2 runtime (required for V2 / BlazorWebView functionality)
-- Visual Studio with .NET 11 support or the `dotnet` CLI for building and running
+- Visual Studio 2026 (18.12 or later) or the `dotnet` CLI for building and running
 
 If you don't have WebView2 installed, download and install the Evergreen WebView2 runtime from Microsoft.
 
